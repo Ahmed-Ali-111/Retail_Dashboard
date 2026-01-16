@@ -1,0 +1,26 @@
+customer_id,Recency,Frequency,Monetary,R_score,F_score,M_score,RFM_score,Segment
+CUST_01,1,507,61609.0,3,2,1,6,Loyal / Potential
+CUST_02,3,488,63872.5,2,1,2,5,Needs Attention
+CUST_03,3,465,63234.0,2,1,2,5,Needs Attention
+CUST_04,1,474,63690.5,3,1,2,6,Loyal / Potential
+CUST_05,5,544,70095.0,1,3,3,7,Loyal / Potential
+CUST_06,3,481,61023.0,2,1,1,4,Needs Attention
+CUST_07,1,491,63846.5,3,1,2,6,Loyal / Potential
+CUST_08,2,533,69908.5,3,3,3,9,Champions
+CUST_09,2,519,63834.5,3,3,2,8,Champions
+CUST_10,1,501,65851.5,3,2,2,7,Loyal / Potential
+CUST_11,1,503,63096.0,3,2,2,7,Loyal / Potential
+CUST_12,1,498,63275.5,3,2,2,7,Loyal / Potential
+CUST_13,1,534,68109.5,3,3,3,9,Champions
+CUST_14,2,484,62692.0,3,1,1,5,Needs Attention
+CUST_15,2,519,65331.5,3,3,2,8,Champions
+CUST_16,3,515,67663.0,2,2,3,7,Loyal / Potential
+CUST_17,7,487,61505.0,1,1,1,3,At Risk / Lost
+CUST_18,2,507,63002.5,3,2,2,7,Loyal / Potential
+CUST_19,2,487,64045.5,3,1,2,6,Loyal / Potential
+CUST_20,3,507,64030.0,2,2,2,6,Loyal / Potential
+CUST_21,4,498,65086.0,2,2,2,6,Loyal / Potential
+CUST_22,4,501,65784.0,2,2,2,6,Loyal / Potential
+CUST_23,4,513,67766.0,2,2,3,7,Loyal / Potential
+CUST_24,1,543,71180.5,3,3,3,9,Champions
+CUST_25,1,476,60979.5,3,1,1,5,Needs Attention
