@@ -220,7 +220,7 @@ def home_page():
     st.caption("Interactive dashboard for retail sales & performance insights")
     col1, col2, col3 = st.columns([1, 5, 1])
     with col2:
-        st.image("picture3.PNG", use_container_width=True)
+        st.image("picture3.png", use_container_width=True)
 
 def executive_overview():
     st.title("📌 Executive Overview")
