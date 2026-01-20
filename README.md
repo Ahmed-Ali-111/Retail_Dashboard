@@ -24,3 +24,5 @@ The dashboard helps decision-makers:
 - Track sales trends across time and seasons
 - Compare performance across sales channels
 
+## ▶️ Click This Link To Open The Dashboard
+https://retail-store-dashboard-88vazcxidfypsemffhgldl.streamlit.app/
